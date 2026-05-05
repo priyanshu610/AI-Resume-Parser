@@ -1,0 +1,16 @@
+# Core
+streamlit>=1.35.0
+python-dotenv>=1.0.0
+
+# LangChain + Mistral
+langchain>=0.2.0
+langchain-core>=0.2.0
+langchain-mistralai>=0.1.0
+mistralai>=1.0.0
+
+# PDF parsing
+pdfplumber>=0.10.0
+
+# Utilities
+pydantic>=2.5.0
+tenacity>=8.2.0
